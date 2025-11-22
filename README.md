@@ -7,9 +7,8 @@
 3. [Deployment Architectures](#deployment-architectures)
 4. [High Availability Architecture](#high-availability-architecture)
 5. [Cloud Architecture Patterns](#cloud-architecture-patterns)
-6. [Microservices Integration](#microservices-integration)
-7. [Security Architecture](#security-architecture)
-8. [Scalability Patterns](#scalability-patterns)
+6. [Security Architecture](#security-architecture)
+7. [Scalability Patterns](#scalability-patterns)
 
 ---
 
